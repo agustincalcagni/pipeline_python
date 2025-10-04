@@ -1,0 +1,4 @@
+108, Footwear
+1775, Clothing
+2538, Outerwear
+3181, Accessories
